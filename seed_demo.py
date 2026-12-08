@@ -11,8 +11,8 @@ from datetime import date, timedelta
 
 import server as s
 
-if "demo" not in os.path.basename(s.ROOT).lower():
-    sys.exit("Refusing to run: this folder is not the demo copy.")
+if not getattr(s, "DEMO", False):
+    sys.exit("Refusing to run: server.py here is not the demo build.")
 
 for suffix in ("", "-wal", "-shm"):
     if os.path.exists(s.DB_PATH + suffix):
