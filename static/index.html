@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PM Job Hunt (demo)</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%232f6f73'/><path d='M9 22V10h7a4 4 0 010 8h-7' stroke='white' stroke-width='3' fill='none'/></svg>">
+<link rel="stylesheet" href="/static/app.css">
+<script>
+  try { var t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
+</head>
+<body>
+<div class="shell">
+  <aside class="sidebar">
+    <div class="brand"><span class="brand-mark">P</span><span>PM Job Hunt</span></div>
+    <div class="demo-badge" title="All companies, roles and people here are fictional">Demo data</div>
+    <nav id="nav"></nav>
+    <div class="sidebar-foot">
+      <button class="btn ghost small" id="themeBtn" title="Toggle light / dark"></button>
+      <div class="muted tiny" id="todayLabel"></div>
+    </div>
+  </aside>
+  <main id="main"></main>
+</div>
+<div id="drawer" class="drawer" hidden></div>
+<div id="modal" class="modal" hidden></div>
+<div id="toast" class="toast" hidden></div>
+<script src="/static/app.js"></script>
+</body>
+</html>
