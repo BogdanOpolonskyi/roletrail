@@ -14,16 +14,18 @@ This demo contains fictional data only: invented companies, people and links.
 
 ## Run it
 
-You need Python 3. Nothing else to install.
+You need Git and Python 3. Nothing else to install.
 
 ```bash
+git clone https://github.com/BogdanOpolonskyi/roletrail.git
+cd roletrail
 python3 seed_demo.py   # creates the fictional sample data
 python3 server.py      # then open http://127.0.0.1:8788
 ```
 
-Running `seed_demo.py` again resets the sample data.
+Running `seed_demo.py` again resets the sample data. To use another port, run `PORT=9000 python3 server.py` and open that port instead.
 
-This repository is a demo build: it is offline by design: outbound network is blocked. "Fetch all" reads built-in sample jobs, and a few extra postings appear on the next scan.
+This is a demo build and works offline: outbound network access is blocked. "Fetch all" reads built-in sample jobs, and a few extra postings appear on the next scan.
 
 ## Tests
 
